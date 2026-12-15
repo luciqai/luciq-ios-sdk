@@ -13,7 +13,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Luciq",
-            url: "https://github.com/luciqai/luciq-ios-sdk/releases/download/19.16.0/Luciq-XCFramework.zip",
-            checksum: "99872d746bd7e006d660829595e40407ed33c496926e69a75b0dab761f11bae6")
+            url: "https://ios-releases.luciq.ai/custom_spm/pr-8718/19.13.0-990563/Luciq/archive.zip",
+            checksum: "2263942823edc362aea054027c73c92e466f0415194c09bdbae2989939003d3e")
     ]
 )
